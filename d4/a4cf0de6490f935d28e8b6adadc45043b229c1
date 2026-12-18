@@ -1,0 +1,16 @@
+superset/daos/report.py
+  h_0cc3b7d7475c37 412-413,419,422-426
+tests/unit_tests/daos/test_report_dao.py
+  h_0cc3b7d7475c37 27,340-401
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2",
+  "base_commit_sha": "d4a4cf0de6490f935d28e8b6adadc45043b229c1",
+  "prompts": {},
+  "humans": {
+    "h_0cc3b7d7475c37": {
+      "author": "eleanor.zhu <eleanore.zhu@gmail.com>"
+    }
+  }
+}
